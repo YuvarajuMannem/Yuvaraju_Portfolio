@@ -19,8 +19,8 @@
   ],
   "rewrites": [
     {
-      "source": "/:path*",
-      "destination": "/index.html"
+      "source": "/((?!assets/|style\\.css|script\\.js|mediaqueries\\.css|README\\.md).*)",
+      "destination": "/"
     }
   ]
 }
