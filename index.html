@@ -208,22 +208,55 @@
 
         <!-- Interactive Category Filter Tabs -->
         <div class="project-filters" role="tablist" aria-label="Filter projects by category">
-          <button type="button" class="filter-btn active" data-filter="all">All Projects <span class="filter-count">7</span></button>
-          <button type="button" class="filter-btn" data-filter="ai">AI &amp; GenAI <span class="filter-count">4</span></button>
-          <button type="button" class="filter-btn" data-filter="backend">Backend &amp; APIs <span class="filter-count">4</span></button>
+          <button type="button" class="filter-btn active" data-filter="all">All Projects <span class="filter-count">11</span></button>
+          <button type="button" class="filter-btn" data-filter="ai">AI &amp; Agentic AI <span class="filter-count">5</span></button>
+          <button type="button" class="filter-btn" data-filter="sde">SDE &amp; Systems <span class="filter-count">3</span></button>
           <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack <span class="filter-count">4</span></button>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: RepoScan Roadmap -->
-          <div class="project-card" data-category="ai backend" data-project-id="reposcan">
+          <!-- Agentic AI #1: AgentEval Guard -->
+          <div class="project-card" data-category="ai" data-project-id="agenteval">
+            <div class="project-image" onclick="openProjectModal('agenteval')">
+              <div class="browser-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="project-featured-badge"><i class="fa-solid fa-shield-halved"></i> Agentic AI</span>
+              <img src="./assets/project-agenteval.jpg" alt="AgentEval Guard Interface" />
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>LangGraph</span>
+                <span>Agentic RAG</span>
+                <span>Guardrails</span>
+                <span>Eval Suite</span>
+                <span>Groq API</span>
+              </div>
+              <h3>AgentEval Guard</h3>
+              <p>Self-correcting Agentic RAG pipeline with relevance grading, query rewriting, prompt-injection/PII guardrails, and an automated eval suite achieving 100% context recall and 0.935 faithfulness.</p>
+              
+              <div class="project-action-buttons">
+                <a href="https://github.com/YuvarajuMannem/agenteval-guard" target="_blank" class="btn-card-primary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <button type="button" class="btn-card-details" onclick="openProjectModal('agenteval')">
+                  <i class="fa-solid fa-circle-info"></i> Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Agentic AI #2: RepoScan Roadmap -->
+          <div class="project-card" data-category="ai" data-project-id="reposcan">
             <div class="project-image" onclick="openProjectModal('reposcan')">
               <div class="browser-dots">
                 <span class="dot red"></span>
                 <span class="dot yellow"></span>
                 <span class="dot green"></span>
               </div>
-              <span class="project-featured-badge"><i class="fa-solid fa-sparkles"></i> New AI</span>
+              <span class="project-featured-badge"><i class="fa-solid fa-sparkles"></i> Agentic AI</span>
               <img src="./assets/project-reposcan.jpg" alt="RepoScan Roadmap Interface" />
             </div>
             <div class="project-info">
@@ -251,15 +284,15 @@
             </div>
           </div>
 
-          <!-- Project 2: Prompt2SQL AI -->
-          <div class="project-card" data-category="ai backend" data-project-id="prompt2sql">
+          <!-- Agentic AI #3: Prompt2SQL AI -->
+          <div class="project-card" data-category="ai" data-project-id="prompt2sql">
             <div class="project-image" onclick="openProjectModal('prompt2sql')">
               <div class="browser-dots">
                 <span class="dot red"></span>
                 <span class="dot yellow"></span>
                 <span class="dot green"></span>
               </div>
-              <span class="project-featured-badge"><i class="fa-solid fa-database"></i> New AI</span>
+              <span class="project-featured-badge"><i class="fa-solid fa-database"></i> Applied AI</span>
               <img src="./assets/project-prompt2sql.jpg" alt="Prompt2SQL AI Interface" />
             </div>
             <div class="project-info">
@@ -287,8 +320,107 @@
             </div>
           </div>
 
-          <!-- Project 3: Enterprise RAG FastAPI (Flagship AI/ML) -->
-          <div class="project-card" data-category="ai backend" data-project-id="documind">
+          <!-- SDE Systems #1: RateShield Gateway -->
+          <div class="project-card" data-category="sde" data-project-id="rateshield">
+            <div class="project-image" onclick="openProjectModal('rateshield')">
+              <div class="browser-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="project-featured-badge"><i class="fa-solid fa-gauge-high"></i> SDE Systems</span>
+              <img src="./assets/project-rateshield.jpg" alt="RateShield Gateway Interface" />
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>FastAPI</span>
+                <span>Redis Lua</span>
+                <span>Token Bucket</span>
+                <span>Sliding Window</span>
+                <span>Concurrency</span>
+              </div>
+              <h3>RateShield Gateway</h3>
+              <p>Distributed rate limiter supporting Token Bucket and Sliding Window algorithms with atomic Redis Lua scripts, Fail-Open/Closed circuit breaking, and 307k RPS local throughput (0.005ms p99).</p>
+              
+              <div class="project-action-buttons">
+                <a href="https://github.com/YuvarajuMannem/rateshield-gateway" target="_blank" class="btn-card-primary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <button type="button" class="btn-card-details" onclick="openProjectModal('rateshield')">
+                  <i class="fa-solid fa-circle-info"></i> Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SDE Systems #2: PulseQueue -->
+          <div class="project-card" data-category="sde" data-project-id="pulsequeue">
+            <div class="project-image" onclick="openProjectModal('pulsequeue')">
+              <div class="browser-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="project-featured-badge"><i class="fa-solid fa-layer-group"></i> SDE Systems</span>
+              <img src="./assets/project-pulsequeue.jpg" alt="PulseQueue Interface" />
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>SQLite WAL</span>
+                <span>Idempotency</span>
+                <span>DLQ</span>
+              </div>
+              <h3>PulseQueue</h3>
+              <p>Fault-tolerant async job and webhook queue featuring idempotency keys, worker leases (visibility timeouts), exponential backoff retries, delayed scheduling, and Dead Letter Queue replay.</p>
+              
+              <div class="project-action-buttons">
+                <a href="https://github.com/YuvarajuMannem/pulsequeue" target="_blank" class="btn-card-primary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <button type="button" class="btn-card-details" onclick="openProjectModal('pulsequeue')">
+                  <i class="fa-solid fa-circle-info"></i> Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SDE Systems #3: TurboCache -->
+          <div class="project-card" data-category="sde" data-project-id="turbocache">
+            <div class="project-image" onclick="openProjectModal('turbocache')">
+              <div class="browser-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="project-featured-badge"><i class="fa-solid fa-bolt"></i> SDE Systems</span>
+              <img src="./assets/project-turbocache.jpg" alt="TurboCache Interface" />
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>O(1) LRU / LFU</span>
+                <span>Singleflight</span>
+                <span>Asyncio</span>
+                <span>TTL</span>
+              </div>
+              <h3>TurboCache</h3>
+              <p>Thread-safe O(1) LRU &amp; LFU caching engine with TTL expiration and Singleflight request coalescing that collapses 100 concurrent hot-key misses into 1 origin DB fetch.</p>
+              
+              <div class="project-action-buttons">
+                <a href="https://github.com/YuvarajuMannem/turbocache" target="_blank" class="btn-card-primary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <button type="button" class="btn-card-details" onclick="openProjectModal('turbocache')">
+                  <i class="fa-solid fa-circle-info"></i> Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7: Enterprise RAG FastAPI -->
+          <div class="project-card" data-category="ai" data-project-id="documind">
             <div class="project-image" onclick="openProjectModal('documind')">
               <div class="browser-dots">
                 <span class="dot red"></span>
@@ -321,8 +453,8 @@
               </div>
             </div>
           </div>
-          <!-- Project 4 -->
-          <div class="project-card" data-category="fullstack backend" data-project-id="bookverse">
+          <!-- Project 8 -->
+          <div class="project-card" data-category="fullstack" data-project-id="bookverse">
             <div class="project-image" onclick="openProjectModal('bookverse')">
               <div class="browser-dots">
                 <span class="dot red"></span>
@@ -559,7 +691,9 @@
               <div class="skill-pill">Node.js</div>
               <div class="skill-pill">Express.js</div>
               <div class="skill-pill">RESTful APIs</div>
-              <div class="skill-pill">Redis Pub/Sub</div>
+              <div class="skill-pill">Redis Pub/Sub &amp; Lua</div>
+              <div class="skill-pill">Rate Limiting &amp; Caching</div>
+              <div class="skill-pill">Async Job Queues</div>
               <div class="skill-pill">Server-Sent Events (SSE)</div>
               <div class="skill-pill">Docker Containerization</div>
               <div class="skill-pill">MongoDB</div>

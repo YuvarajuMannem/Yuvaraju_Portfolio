@@ -36,6 +36,61 @@ function copyEmail() {
 
 // Project Architecture Modal Data
 const PROJECT_DETAILS = {
+  agenteval: {
+    title: "AgentEval Guard",
+    tags: ["Python", "LangGraph", "Agentic RAG", "Guardrails", "Eval Suite", "Groq API"],
+    summary:
+      "Self-correcting Agentic RAG architecture with input prompt-injection/PII guardrails, BM25 retrieval + relevance grading, query rewriting loops, groundedness verification, and an automated golden eval harness.",
+    highlights: [
+      "Input guardrail blocks prompt injection attempts and sensitive PII (SSN/cards) before LLM invocation.",
+      "LangGraph conditional loop grades retrieved chunks and rewrites low-relevance queries (capped by step budget).",
+      "Output verifier computes token-support faithfulness against retrieved citations.",
+      "Automated golden eval suite achieved 100% context recall, 100% guardrail block accuracy, and 0.935 avg faithfulness."
+    ],
+    liveUrl: "",
+    githubUrl: "https://github.com/YuvarajuMannem/agenteval-guard"
+  },
+  rateshield: {
+    title: "RateShield Gateway",
+    tags: ["Python", "FastAPI", "Redis Lua", "Token Bucket", "Sliding Window", "Load Benchmark"],
+    summary:
+      "Production-grade distributed rate limiter supporting Token Bucket and Sliding Window algorithms with atomic Redis Lua scripts, thread-safe RLock fallback, and configurable Fail-Open / Fail-Closed degradation.",
+    highlights: [
+      "Atomic Redis Lua scripts prevent read-check-update race conditions across horizontally scaled API nodes.",
+      "Supports burst-tolerant Token Bucket and strict-boundary Sliding Window with HTTP 429 & Retry-After headers.",
+      "Configurable Fail-Open vs Fail-Closed outage policy for resilient API availability vs strict security.",
+      "Benchmarked at 307,505 req/sec local throughput across 8 threads with 0.005ms p99 middleware overhead."
+    ],
+    liveUrl: "",
+    githubUrl: "https://github.com/YuvarajuMannem/rateshield-gateway"
+  },
+  pulsequeue: {
+    title: "PulseQueue",
+    tags: ["Python", "FastAPI", "SQLite WAL", "Idempotency", "Worker Leases", "Dead Letter Queue"],
+    summary:
+      "Fault-tolerant asynchronous job and webhook queue implementing at-least-once delivery, unique idempotency keys, visibility timeouts, exponential backoff retries, and Dead Letter Queue replay.",
+    highlights: [
+      "Idempotency keys prevent duplicate job creation on client retries.",
+      "Worker visibility leases automatically reclaim and re-queue jobs if a worker crashes mid-execution.",
+      "Exponential backoff retries route persistent poison-pill failures to a Dead Letter Queue (DLQ) with 1-click replay.",
+      "Backed by SQLite WAL mode with atomic BEGIN IMMEDIATE lease claims."
+    ],
+    liveUrl: "",
+    githubUrl: "https://github.com/YuvarajuMannem/pulsequeue"
+  },
+  turbocache: {
+    title: "TurboCache",
+    tags: ["Python", "FastAPI", "O(1) LRU & LFU", "Singleflight", "Asyncio", "TTL"],
+    summary:
+      "Thread-safe concurrent cache-aside engine supporting O(1) LRU and frequency-bucketed LFU eviction policies, TTL expiration, and Singleflight request coalescing to eliminate cache stampedes.",
+    highlights: [
+      "O(1) LRU via OrderedDict and O(1) LFU via min-frequency doubly-linked buckets with thread-safe RLock.",
+      "Singleflight asyncio task coalescing collapses thundering-herd misses on hot expired keys into 1 origin DB fetch.",
+      "Benchmark verified 100 concurrent misses reduced to 1 DB fetch (99% origin load reduction)."
+    ],
+    liveUrl: "",
+    githubUrl: "https://github.com/YuvarajuMannem/turbocache"
+  },
   reposcan: {
     title: "RepoScan Roadmap",
     tags: ["Python", "LangChain", "LangGraph", "Groq API", "FastAPI", "MongoDB"],
