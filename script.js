@@ -47,7 +47,7 @@ const PROJECT_DETAILS = {
       "Output verifier computes token-support faithfulness against retrieved citations.",
       "Automated golden eval suite achieved 100% context recall, 100% guardrail block accuracy, and 0.935 avg faithfulness."
     ],
-    liveUrl: "",
+    liveUrl: "https://agenteval-guard.vercel.app",
     githubUrl: "https://github.com/YuvarajuMannem/agenteval-guard"
   },
   rateshield: {
@@ -61,7 +61,7 @@ const PROJECT_DETAILS = {
       "Configurable Fail-Open vs Fail-Closed outage policy for resilient API availability vs strict security.",
       "Benchmarked at 307,505 req/sec local throughput across 8 threads with 0.005ms p99 middleware overhead."
     ],
-    liveUrl: "",
+    liveUrl: "https://rateshield-gateway.vercel.app",
     githubUrl: "https://github.com/YuvarajuMannem/rateshield-gateway"
   },
   pulsequeue: {
@@ -75,7 +75,7 @@ const PROJECT_DETAILS = {
       "Exponential backoff retries route persistent poison-pill failures to a Dead Letter Queue (DLQ) with 1-click replay.",
       "Backed by SQLite WAL mode with atomic BEGIN IMMEDIATE lease claims."
     ],
-    liveUrl: "",
+    liveUrl: "https://pulsequeue-rose.vercel.app",
     githubUrl: "https://github.com/YuvarajuMannem/pulsequeue"
   },
   turbocache: {
@@ -88,7 +88,7 @@ const PROJECT_DETAILS = {
       "Singleflight asyncio task coalescing collapses thundering-herd misses on hot expired keys into 1 origin DB fetch.",
       "Benchmark verified 100 concurrent misses reduced to 1 DB fetch (99% origin load reduction)."
     ],
-    liveUrl: "",
+    liveUrl: "https://turbocache-delta.vercel.app",
     githubUrl: "https://github.com/YuvarajuMannem/turbocache"
   },
   reposcan: {
